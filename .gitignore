@@ -1,6 +1,9 @@
 
 *.txt
 !03-Guess_Scrambled_Word/words.txt
+!07-Typing_Speed_Checker/words/easy.txt
+!07-Typing_Speed_Checker/words/medium.txt
+!07-Typing_Speed_Checker/words/hard.txt
 
 *.exe
 
